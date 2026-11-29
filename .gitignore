@@ -1,0 +1,10 @@
+# 2026-11-27 01:42 +03: job 149, public-repo hygiene (Boss rule: nothing internal is ever pushed)
+node_modules/
+.env*
+*.log
+.claude/
+CLAUDE.md
+docs/
+.remember/
+napkin.md
+tmp/

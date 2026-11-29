@@ -1,0 +1,9 @@
+{
+  "name": "kwtsms-mongodb",
+  "version": "0.1.0",
+  "description": "kwtSMS add-on for MongoDB Atlas: one Atlas Function for a database trigger that sends SMS",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "test": "node --test tests/*.test.js" },
+  "engines": { "node": ">=18" }
+}
