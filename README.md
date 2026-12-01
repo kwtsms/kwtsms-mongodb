@@ -43,7 +43,7 @@ Source: [Atlas trigger limitations](https://www.mongodb.com/docs/atlas/atlas-ui/
 
 ## Before you start
 
-- A kwtSMS account: [www.kwtsms.com](https://www.kwtsms.com), sign up at [www.kwtsms.com/cportal/signup/](https://www.kwtsms.com/cportal/signup/). API access must be on for the account.
+- A kwtSMS account: [www.kwtsms.com](https://www.kwtsms.com), sign up at [www.kwtsms.com/cportal/signup/](https://www.kwtsms.com/cportal/signup/?utm_source=mongodb&utm_medium=readme&utm_campaign=integrations). API access must be on for the account.
 - An **API username and password** (not your portal login). Read the [API documentation](https://www.kwtsms.com/api-documentation.html) first if you have not used the API.
 - A **Sender ID**. Test mode works with the shared `KWT-SMS`. Live sending needs your own approved Sender ID (a private Transactional Sender ID for OTP).
 - Credits, only for live sending.
