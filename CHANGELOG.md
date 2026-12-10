@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Added
+- Error code ERR037 (HTTPS required).
+
 ## 0.1.0 (2026-11-27)
 
 ### Added
