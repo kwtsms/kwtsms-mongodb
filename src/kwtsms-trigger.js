@@ -58,7 +58,9 @@ const ERR_REASONS = {
   ERR032: 'the message was rejected (spam)',
   ERR034: 'this IP is a banned proxy or VPN',
   ERR035: 'the daily international SMS limit is reached',
-  ERR036: 'emoji are not supported'
+  ERR036: 'emoji are not supported',
+  // 2026-12-10 10:21 +03: ERR037 added (live 2027-01-01), #466
+  ERR037: 'HTTPS required, plain http is refused from 2027-01-01 (use https://www.kwtsms.com/API/)'
 };
 
 // ---------------------------------------------------------------------------------------------
