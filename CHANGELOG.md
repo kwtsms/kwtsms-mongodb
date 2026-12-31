@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+- The list of error codes matches the API documentation: ERR005 and ERR034 are gone.
+
 ## 0.1.0 (2026-11-27)
 
 ### Added

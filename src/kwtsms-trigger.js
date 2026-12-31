@@ -41,7 +41,6 @@ const ERR_REASONS = {
   ERR002: 'a required API parameter is missing',
   ERR003: 'wrong API username or password',
   ERR004: 'the account has no API access',
-  ERR005: 'the kwtSMS account is blocked',
   ERR006: 'no valid number was submitted',
   ERR008: 'the Sender ID is banned',
   ERR009: 'the message is empty',
@@ -56,7 +55,6 @@ const ERR_REASONS = {
   ERR028: 'the same number was messaged too soon',
   ERR031: 'the message was rejected (bad language)',
   ERR032: 'the message was rejected (spam)',
-  ERR034: 'this IP is a banned proxy or VPN',
   ERR035: 'the daily international SMS limit is reached',
   ERR036: 'emoji are not supported'
 };
